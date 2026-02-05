@@ -1,0 +1,12 @@
+# Maven
+target/
+*.class
+
+# Logs (No subir registros locales al repo)
+logs/
+*.log
+
+# IDEs
+.idea/
+.vscode/
+*.iml
